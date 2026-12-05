@@ -2,34 +2,62 @@
 
 <img src="/img/logo/throne.png" class="right" width="200px">
 
-**[Throne](https://github.com/throneproj/Throne)** — мультиядерный клиент для подключения к [прокси-серверам](/network/vpns/proxy) на Windows, macOS и Linux. Он характерен гибкостью и очень богатой настройкой.
+**[Throne](https://github.com/throneproj/Throne)** — клиент для подключения к [прокси-серверам](/network/vpns/proxy) на Windows, macOS и Linux. Он поддерживает гибкую настройку маршрутизации, [ссылок-подписок](/network/vpns/sublinks) и профилей. Для Android доступно отдельное приложение [Throne for Android](https://github.com/throneproj/ThroneForAndroid).
 
 ## История
 
-Проект Throne был создан весной 2024 года [Mahdi-zarei](https://github.com/Mahdi-zarei), поклонником малоактивного [Nekoray](https://github.com/MatsuriDayo/nekoray), который годом позже был архивирован. Каждое прокси-приложение должно своевременно обновлять ядро, чтобы поддерживать новые возможности и протоколы, внедрять исправления безопасности, поэтому оригинал устарел безвозвратно. За это время был полностью переделан интерфейс и добавлено огромное количество новых функций. Throne написан на C++ через графическую библиотеку [Qt](https://ru.wikipedia.org/wiki/Qt).
+Throne развился из форка [Nekoray](https://github.com/MatsuriDayo/nekoray), созданного разработчиком Mahdi-zarei. Оригинальный репозиторий Nekoray был архивирован в 2025 году. В Throne обновили интерфейс и добавили новые функции. Интерфейс приложения написан на C++ с использованием [Qt](https://ru.wikipedia.org/wiki/Qt).
 
-<img src="/img/apps/throne/throne-interface.png">
+<img src="/img/network/vpns/throne/interface.png">
 
 ## Особенности
 
-Throne поставляется в пакетах, установщиках и портативно. Поддерживает несколько систем и архитектур: Windows-legacy, arm и amd64, linux и macos. Использует два ядра: xray и singbox, имеет протоколы от обоих. Общий список поддерживаемых протоколов превышает 20 штук, включая небезызвестные VLESS и [Amnezia WG](/network/vpns/amneziawg) последней версии. Поддерживает пользовательское раздельное туннелирование, HWID, балансировку и серверное туннелирование xray json. Поставляется только через Гитхаб ([ссылка на последний релиз](https://github.com/throneproj/Throne/releases/latest)).
+Throne доступен в виде установщика, пакетов и портативных сборок. Он использует ThroneCore на базе sing-box и Xray для профилей, которым требуется это ядро. Среди поддерживаемых протоколов — VLESS, Shadowsocks, Hysteria2, WireGuard и [AmneziaWG](/network/vpns/amneziawg). Приложение поддерживает подписки, правила маршрутизации, автоматический выбор сервера и пользовательские конфигурации.
 
-Один из его минусов заключается в том, что нет порта на телефоны. Его полную настройку можно назвать долгой и сравнительно сложной. Ниже приведён гайд со скриншотами.
+Настройка Throne может занять время. Ниже приведён пример настройки настольной версии со скриншотами. Для Android см. [официальное руководство](https://throneproj.github.io/android/).
+
+## Скачать приложение
+
+* Windows: https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-windows-universal-installer.exe
+* macOS 14.4+ (ARM64): https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-macos-arm64.zip
+* Linux deb (x64): https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-debian-amd64.deb
+* Linux deb (ARM64): https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-debian-arm64.deb
+* Linux x64: https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-linux-amd64.zip
+* Linux ARM64: https://github.com/throneproj/Throne/releases/download/1.4.6/Throne-1.4.6-linux-arm64.zip
+* Android: https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.1/Throne-2.1.1-arm64-v8a.apk
+
+Другие сборки, включая версии для старых Windows и macOS, доступны на страницах [релизов Throne](https://github.com/throneproj/Throne/releases/latest) и [релизов Throne for Android](https://github.com/throneproj/ThroneForAndroid/releases/latest). Для macOS также доступен Homebrew, а для Linux — репозитории пакетов и AUR. Подробнее см. [официальную инструкцию по установке](https://throneproj.github.io/get_started/installation/).
 
 ## Настройка
 
-1. В интерфейсе выбираем тему по вкусу.
-2. Выбираем язык по желанию.
-3. Запускаем свёрнутым в трей ([скриншот 1-2-3](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/1-2-3.jpg)).
-4. Включаем автоматическое обновление подписки.
-5. Включаем очистку списка серверов перед обновлением подписки.
-6. Включаем HWID ([скриншот 4-5-6](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/4-5-6.jpg)).
-7. Запоминаем последний профиль для автоматического применения при запуске приложения ([скриншот 7](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/7.jpg)).
-8. Для корректной поддержки серверов с IPv6 включаем IPv6 в настройках TUN ([скриншот 8](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/8.jpg)).
-9. Выставляем один из режимов. Режим системного прокси открывает порт на localhost — не туннелирует другие приложения на localhost, не требует права администратора, не допускает утечку QUIC. Режим TUN проксирует абсолютно всё, требует администратора, может не работать на win 7. Утечка QUIC мешает туннелированию серверного уровня, для её предотвращения можно отключить QUIC в браузере или на уровне серверного конфига. Без режима программа ничего не проксирует. В отличие от других приложений в Throne режим системного прокси не приводит к отключению Интернета, когда сервер не запущен ([скриншот 9](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/9.jpg)).
-10. Добавляя подписку через ctrl+v, обязательно создаём под неё отдельную группу, иначе автообновление не будет работать ([скриншот 10](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/10.jpg)).
-11. Помимо подписок в Троне отлично работают конфиги формата AWG 1.5/2 для WARP, т. к. они не являются подписками, их стоит добавлять в дефолтный профиль. Через клик правой кнопкой мыши по серверу можно измерить пинг и скорость, Трон измеряет пинг исключительно точно ([скриншот 11](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/11.jpg)).
-12. Если у нас есть желание сделать всё максимально удобно, я рекомендую настроить маршрутизацию. Самое базовое, что мы можем сделать, чтобы облегчить себе жизнь — вывести приложение для торрентов напрямую, чтобы сервер не блокировал вас. Заходим в маршруты — настройки маршрутизации — маршрут — новый структурированный профиль, в напрямую пишем название процесса нашего торрента и имя для профиля, после чего ставим себе этот профиль. На скриншоте видно, что я уже создал профиль Torrent. Можно сделать такое с любыми программами ([скриншот 12](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/12.jpg)).
-13. В «утилитах» можно проверить наличие автоматических обновлений.
-14. Там же есть большая зелёная кнопка, ею запускайте нужный вам сервер ([скриншот 13-14](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/13-14.jpg)).
-15. При желании для того чтобы добавить балансировщик (автовыбор рабочего сервера): клик правой кнопкой мыши по области — новый профиль — автовыбор, выбираем подписку и вводим название ([скриншот 15](https://bafybeig5kar3tg6xjay3bolhaknrcezyqiqrf2wwwz75yn7hhsyrdkihdq.ipfs.inbrowser.link/15.PNG)).
+1. Выберите тему и язык интерфейса.
+2. При желании включите запуск приложения свёрнутым в системный трей.
+   <img src="/img/network/vpns/throne/interface-settings.png" class="centered">
+3. Включите автоматическое обновление подписок.
+4. При необходимости включите очистку списка профилей перед обновлением подписки. При этом результаты их тестирования будут потеряны.
+5. Включайте отправку HWID только если этого требует поставщик подписки. При включении Throne передаёт ему идентификатор устройства, модель и версию ОС ([подробнее о передаваемых данных](https://throneproj.github.io/reference/privacy/#hwid)). На скриншоте настройка включена для примера.
+   <img src="/img/network/vpns/throne/subscription-settings.png" class="centered">
+6. Включите запоминание последнего профиля, чтобы приложение подключалось к нему при запуске.
+   <img src="/img/network/vpns/throne/remember-profile.png" class="centered">
+7. Если требуется IPv6, включите его в настройках TUN.
+   <img src="/img/network/vpns/throne/tun-ipv6.png" class="centered">
+8. Выберите режим подключения:
+   * **Системный прокси** направляет через Throne приложения, которые используют системные настройки прокси. Права администратора не нужны. Приложения, игнорирующие эти настройки, могут подключаться напрямую; в том числе QUIC-трафик браузера может обходить прокси.
+   * **TUN** направляет трафик компьютера через виртуальный сетевой адаптер и требует повышенных прав для ядра. Правила маршрутизации определяют, пойдёт ли перехваченный трафик через прокси, напрямую или будет заблокирован. Проверьте подключение и отсутствие утечек после настройки.
+
+   Если ни один режим не включён, приложения всё равно могут использовать запущенный профиль через вручную настроенный локальный SOCKS- или HTTP-прокси. Подробнее о режимах — в [документации Throne](https://throneproj.github.io/guides/proxy_modes/).
+   <img src="/img/network/vpns/throne/connection-modes.png" class="centered">
+9. Скопируйте ссылку-подписку и нажмите `Ctrl+V`. Выберите создание новой группы подписки: при простом добавлении профилей адрес подписки не сохраняется и автоматически обновлять её не получится.
+   <img src="/img/network/vpns/throne/import-subscription.png" class="centered">
+10. Отдельные конфигурации, не являющиеся подпиской, можно добавить в обычную группу. Throne также поддерживает [Cloudflare WARP](https://throneproj.github.io/advanced/warp/). Чтобы проверить задержку или скорость, нажмите правой кнопкой мыши на профиль и выберите нужный тест.
+    <img src="/img/network/vpns/throne/profile-test.png" class="centered">
+11. При необходимости настройте маршрутизацию. Откройте настройки маршрутизации, создайте структурированный профиль, задайте ему имя и добавьте нужные приложения в список «Напрямую». Затем сохраните и выберите профиль. Имя процесса должно совпадать точно; в Linux и macOS для имени без `.exe` используется префикс `processName:`. Правила по имени процесса применяются только к трафику, который поступает в Throne.
+
+    <img src="/img/network/vpns/throne/routing-profile.png" class="centered">
+
+    Подробнее — в [документации по маршрутизации](https://throneproj.github.io/guides/routing/).
+12. Проверить наличие обновлений можно через меню программы.
+13. Выберите профиль и запустите его кнопкой рядом с меню «Утилиты».
+    <img src="/img/network/vpns/throne/updates-and-start.png" class="centered">
+14. Чтобы включить автоматический выбор рабочего сервера, создайте новый профиль типа «Автовыбор», укажите его название и выберите группы профилей. Затем запустите созданный профиль.
+    <img src="/img/network/vpns/throne/auto-select.png" class="centered">
