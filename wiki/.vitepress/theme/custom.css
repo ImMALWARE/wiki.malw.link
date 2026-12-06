@@ -2,11 +2,19 @@
   --vp-home-hero-image-background-image: linear-gradient(-45deg, #3e63dd 50%, #4861b4 50%);
   --vp-home-hero-image-filter: blur(40px);
   --vp-c-bg: #ffffffe5;
+  --kbd-bg: linear-gradient(180deg, #ffffff 0%, #f1f3f5 100%);
+  --kbd-border: #d0d7de;
+  --kbd-shadow: 0 2px 0 #c6cdd5, inset 0 1px 0 #ffffff;
+  --kbd-text: #1f2328;
 }
 .dark {
   --vp-c-bg: #000000e5;
   --vp-home-hero-image-background-image: linear-gradient(-45deg, #2e2f33 50%, #1d1f24 50%);
   --vp-c-bg-alt: #0f0d13;
+  --kbd-bg: linear-gradient(180deg, #272b33 0%, #1c1f26 100%);
+  --kbd-border: #3a404c;
+  --kbd-shadow: 0 2px 0 #0c0e12, inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --kbd-text: #e6edf3;
 }
 .vp-doc a[href^="http"]::after {
   content: "";
@@ -42,5 +50,50 @@ img {
 ::view-transition-old(root),
 ::view-transition-new(root) {
   animation-duration: 0.6s;
+}
+
+.vp-doc kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25em;
+  min-width: 1.65em;
+  padding: 0.12em 0.45em;
+  margin: 0 0.12em;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.85em;
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+  vertical-align: 0.05em;
+  color: var(--kbd-text);
+  background: var(--kbd-bg);
+  border: 1px solid var(--kbd-border);
+  border-radius: 5px;
+  box-shadow: var(--kbd-shadow);
+}
+.vp-doc kbd svg.kbd-win {
+  width: 0.95em;
+  height: 0.95em;
+}
+.vp-doc kbd > [data-os] {
+  display: none;
+}
+.vp-doc kbd > [data-os="default"],
+html[data-os="mac"] .vp-doc kbd > [data-os="mac"],
+html[data-os="windows"] .vp-doc kbd > [data-os="windows"],
+html[data-os="linux"] .vp-doc kbd > [data-os="linux"],
+html[data-os="android"] .vp-doc kbd > [data-os="android"],
+html[data-os="ios"] .vp-doc kbd > [data-os="ios"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+}
+html[data-os="mac"] .vp-doc kbd.has-mac > [data-os="default"],
+html[data-os="windows"] .vp-doc kbd.has-windows > [data-os="default"],
+html[data-os="linux"] .vp-doc kbd.has-linux > [data-os="default"],
+html[data-os="android"] .vp-doc kbd.has-android > [data-os="default"],
+html[data-os="ios"] .vp-doc kbd.has-ios > [data-os="default"] {
+  display: none;
 }
 

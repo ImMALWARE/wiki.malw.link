@@ -1,6 +1,10 @@
 import { defineConfig } from 'vitepress'
+import { osKbd } from './kbd.mjs'
 
 export default defineConfig({
+  markdown: {
+    config: md => md.use(osKbd)
+  },
   title: "Malw.link Wiki",
   description: "(>⩊<)",
   lang: 'ru',
@@ -33,6 +37,19 @@ export default defineConfig({
     [
       'link',
       { rel: 'icon', href: '/favicon.ico' }
+    ],
+    [
+      'script',
+      {},
+      `(() => {
+        const ua = navigator.userAgent;
+        document.documentElement.dataset.os =
+          /Android/i.test(ua) ? 'android' :
+          /iPhone|iPad|iPod/i.test(ua) ? 'ios' :
+          /Mac/i.test(ua) ? 'mac' :
+          /Win/i.test(ua) ? 'windows' :
+          /Linux/i.test(ua) ? 'linux' : '';
+      })();`
     ]
   ],
   themeConfig: {
