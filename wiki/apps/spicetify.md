@@ -77,7 +77,7 @@ sudo chmod a+wr /usr/share/spotify
 sudo chmod a+wr /usr/share/spotify/Apps -R
 ```
 
-::: warning Внимание
+::: warning
 Путь к Spotify у вас может отличаться.
 :::
 

@@ -3,6 +3,17 @@ import { osKbd } from './kbd.mjs'
 
 export default defineConfig({
   markdown: {
+    codeCopyButton: {
+      tooltipText: 'Скопировать код',
+      copiedText: 'Скопировано'
+    },
+    container: {
+      tipLabel: 'Совет',
+      warningLabel: 'Внимание',
+      dangerLabel: 'Опасно',
+      infoLabel: 'Информация',
+      detailsLabel: 'Подробнее'
+    },
     config: md => md.use(osKbd)
   },
   title: "Malw.link Wiki",
@@ -65,7 +76,12 @@ export default defineConfig({
       text: 'Последнее обновление'
     },
     darkModeSwitchLabel: 'Тема',
-    outlineTitle: 'На этой странице',
+    lightModeSwitchTitle: 'Переключить на светлую тему',
+    darkModeSwitchTitle: 'Переключить на тёмную тему',
+    skipToContentLabel: 'Перейти к содержимому',
+    outline: {
+      label: 'На этой странице'
+    },
     notFound: {
       title: 'Страница не найдена',
       quote: 'Вы перешли по неверной или устаревшей ссылке',

@@ -54,7 +54,7 @@ https://ipfs.io/ipns/k51qzi5uqu5dldod6robuflgitvj276br0xye3adipm3kc0bh17hfiv1e0h
 
 ## Использование в Discord
 
-::: warning Внимание
+::: warning
 Перед выполнением этих действий полностью завершите приложение Discord. Убедитесь, что в трее нет его значка. Если есть, нажмите по нему правой кнопкой -> Quit Discord.
 :::
 

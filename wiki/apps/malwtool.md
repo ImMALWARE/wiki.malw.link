@@ -90,7 +90,7 @@ powershell -command "[Net.ServicePointManager]::SecurityProtocol = [Net.Security
 
 ### Windows 7
 
-::: warning Внимание
+::: warning
 Этим способом можно активировать только Профессиональную (Professional) и Корпоративную (Enterprise) редакцию Windows 7! [Как узнать?](/windows/win7-edition)
 :::
 
