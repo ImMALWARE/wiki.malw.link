@@ -50,7 +50,7 @@
 
     После установки закройте текущую командную строку и откройте новую: обновлённый PATH с adb и fastboot подхватывается только в новых окнах.
 
-    > winget идёт из коробки в Windows 11. В Windows 10 он есть не на всех сборках: поддерживается версия 1809 и новее, а если команды нет — установите «Установщик приложений» (App Installer) из Microsoft Store или пакет вручную с GitHub.
+    > winget идёт из коробки в Windows 11. В Windows 10 он есть не на всех сборках: поддерживается версия 1809 и новее, а если команды нет — установите «Установщик приложений» (App Installer) из Microsoft Store или пакет вручную с [GitHub](https://github.com/microsoft/winget-cli/releases/latest).
 
     На Linux используйте пакетный менеджер, на macOS — [Homebrew](/apps/homebrew): `brew install --cask android-platform-tools`.
 
