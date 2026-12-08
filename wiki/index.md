@@ -94,7 +94,7 @@ import BackdropAnimation from '/.vitepress/theme/components/main_mountains.vue'
 
 ## Android
 - [Удаление системных приложений без root](/android/uninstall-apps)
-- [Разьблокировка загрузчика](/android/unlockboot)
+- [Разблокировка загрузчика](/android/unlockboot)
 - [Root-права](/android/root)
 - <img src="/img/logo/xposed.svg" class="inline"/>[Xposed Framework](/android/xposed)
 
