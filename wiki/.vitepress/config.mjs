@@ -167,6 +167,7 @@ export default defineConfig({
         text: 'Android',
         items: [
           { text: 'Удаление системных приложений без root', link: '/android/uninstall-apps' },
+          { text: 'Разблокировка загрузчика', link: '/android/unlockboot' },
           { text: 'Root-права', link: '/android/root' },
           { text: 'Xposed Framework', link: '/android/xposed' }
         ]
