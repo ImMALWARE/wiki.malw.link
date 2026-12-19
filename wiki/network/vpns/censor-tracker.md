@@ -1,6 +1,8 @@
-# Censor Tracker
+---
+logo: /img/logo/censor-tracker.png
+---
 
-<img src="/img/logo/censor-tracker.png" class="right" width="100px">
+# Censor Tracker
 
 **Censor Tracker** — расширение для Chrome и Firefox, которое проксирует заблокированные сайты.
 

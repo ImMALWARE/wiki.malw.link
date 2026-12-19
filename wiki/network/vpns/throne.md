@@ -1,6 +1,8 @@
-# Throne
+---
+logo: /img/logo/throne.png
+---
 
-<img src="/img/logo/throne.png" class="right" width="200px">
+# Throne
 
 **[Throne](https://github.com/throneproj/Throne)** — клиент для подключения к [прокси-серверам](/network/vpns/proxy) на Windows, macOS и Linux. Он поддерживает гибкую настройку маршрутизации, [ссылок-подписок](/network/vpns/sublinks) и профилей. Для Android доступно отдельное приложение [Throne for Android](https://github.com/throneproj/ThroneForAndroid).
 

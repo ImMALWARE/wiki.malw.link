@@ -1,6 +1,8 @@
-# Orbot
+---
+logo: /img/logo/orbot.png
+---
 
-<img src="/img/logo/orbot.png" class="right" width="120px">
+# Orbot
 
 **Orbot** — это приложение для Android и iOS, которое позволяет направлять свой интернет-трафик через сеть [Tor](https://ru.wikipedia.org/wiki/Tor).
 

@@ -17,7 +17,7 @@
 
 Изображения хранятся локально в `wiki/public/img/` и вставляются в статьи через HTML-тег `<img>` с адресом `/img/...` (не через Markdown `![]()`, атрибут `alt` не нужен):
 - `wiki/public/img/logo/` — логотипы и иконки:
-  - логотип статьи сразу под `#`: `<img src="/img/logo/..." class="right">`
+  - логотип статьи — во frontmatter в начале файла: `logo: /img/logo/...` (без `<img>` в тексте и без `width`/`height`, размер и положение задаёт тема)
   - иконка в списках статей: `<img src="/img/logo/..." class="inline">`
 - `wiki/public/img/<раздел>/<имя-статьи>/` — скриншоты конкретной статьи (подпапка повторяет путь статьи, например `wiki/public/img/apps/ventoy/` или `wiki/public/img/network/vpns/throne/`). Вставляются с `class="centered"`: `<img src="/img/..." class="centered">`.
 

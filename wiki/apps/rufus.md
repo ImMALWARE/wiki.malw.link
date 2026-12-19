@@ -1,6 +1,8 @@
-# Rufus
-<img src="/img/logo/rufus.png" class="right" width="100px">
+---
+logo: /img/logo/rufus.png
+---
 
+# Rufus
 **Rufus** — утилита для создания загрузочных флешек, карт памяти и других носителей. Чаще всего используется для записи [ISO-образов](https://ru.wikipedia.org/wiki/ISO-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7) Windows на флешку.
 
 ## Установка

@@ -1,6 +1,8 @@
-# Windows Subsystem for Android
+---
+logo: /img/logo/wsa.png
+---
 
-<img src="/img/logo/wsa.png" class="right" width="100px">
+# Windows Subsystem for Android
 
 **Windows Subsystem for Android** (WSA) — это эмулятор Android для Windows от Microsoft. Он позволяет запускать Android-приложения на Windows 11 и Windows 10.
 

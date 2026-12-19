@@ -2,7 +2,7 @@ export function osKbd(md) {
   const format = (text, os) => {
     const raw = md.utils.escapeHtml(text)
     const out = os === 'mac'
-      ? raw.replace(/\b(cmd|shift|opt(?:ions?)?)\b/gi, m => ({ cmd: '⌘', shift: '⇧' }[m.toLowerCase()] || '⌥'))
+      ? raw.replace(/\b(cmd|shift|opt(?:ions?)?)\b/gi, m => `<span class="kbd-mac">${{ cmd: '⌘', shift: '⇧' }[m.toLowerCase()] || '⌥'}</span>`)
       : !os || os === 'windows'
         ? raw.replace(/\bwin(?:dows)?\b/gi, '<svg class="kbd-win" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7.5v7.5H0zm8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zm8.5 0H16V16H8.5z"/></svg>')
         : raw

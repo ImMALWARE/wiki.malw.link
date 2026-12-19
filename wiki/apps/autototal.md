@@ -1,6 +1,8 @@
-# AutoTotal
+---
+logo: /img/logo/autototal.png
+---
 
-<img src="/img/logo/autototal.png" class="right" width="100px">
+# AutoTotal
 
 **AutoTotal** — это программа для автоматического сканирования файлов из папки "Загрузки" (и не только) на [VirusTotal](https://ru.wikipedia.org/wiki/VirusTotal).
 

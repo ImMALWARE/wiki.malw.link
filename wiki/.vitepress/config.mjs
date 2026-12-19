@@ -1,7 +1,39 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import { defineConfig } from 'vitepress'
 import { osKbd } from './kbd.mjs'
+import { buildGiscusM3Css, DEFAULT_DARK_TOKENS, DEFAULT_LIGHT_TOKENS } from './theme/giscus-theme.mjs'
+
+const giscusThemes = {
+  'giscus/material-light.css': () => buildGiscusM3Css(DEFAULT_LIGHT_TOKENS, false),
+  'giscus/material-dark.css': () => buildGiscusM3Css(DEFAULT_DARK_TOKENS, true)
+}
 
 export default defineConfig({
+  buildEnd(siteConfig) {
+    fs.mkdirSync(path.join(siteConfig.outDir, 'giscus'), { recursive: true })
+    for (const [file, gen] of Object.entries(giscusThemes)) {
+      fs.writeFileSync(path.join(siteConfig.outDir, file), gen())
+    }
+  },
+  vite: {
+    plugins: [{
+      name: 'giscus-m3-dev',
+      configureServer(server) {
+        server.middlewares.use((req, res, next) => {
+          const gen = giscusThemes[req.url?.split('?')[0].replace(/^\//, '')]
+          if (!gen) return next()
+          res.setHeader('Content-Type', 'text/css; charset=utf-8')
+          res.end(gen())
+        })
+      }
+    }],
+    server: { cors: true },
+    preview: { cors: true },
+    build: {
+      assetsInlineLimit: 0
+    }
+  },
   markdown: {
     codeCopyButton: {
       tooltipText: 'Скопировать код',
@@ -14,7 +46,17 @@ export default defineConfig({
       infoLabel: 'Информация',
       detailsLabel: 'Подробнее'
     },
-    config: md => md.use(osKbd)
+    config: md => {
+      md.use(osKbd)
+      md.core.ruler.push('article_logo', state => {
+        const logo = state.env.frontmatter?.logo
+        const start = state.tokens.findIndex(x => x.type === 'heading_open' && x.tag === 'h1')
+        if (!logo || start < 0) return
+        state.tokens.splice(start, 0, Object.assign(new state.Token('html_block', '', 0), {
+          content: `<img src="${md.utils.escapeHtml(logo)}" class="wiki-intro-logo">\n`
+        }))
+      })
+    }
   },
   title: "Malw.link Wiki",
   description: "(>⩊<)",
@@ -48,6 +90,22 @@ export default defineConfig({
     [
       'link',
       { rel: 'icon', href: '/favicon.ico' }
+    ],
+    [
+      'link',
+      { rel: 'preconnect', href: 'https://fonts.googleapis.com' }
+    ],
+    [
+      'link',
+      { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }
+    ],
+    [
+      'link',
+      { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap' }
+    ],
+    [
+      'link',
+      { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap' }
     ],
     [
       'script',

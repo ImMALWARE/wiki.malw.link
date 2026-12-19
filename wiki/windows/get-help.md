@@ -1,6 +1,8 @@
-# Приложение Get Help в Windows
+---
+logo: /img/logo/get-help.png
+---
 
-<img src="/img/logo/get-help.png" class="right" width="150px">
+# Приложение Get Help в Windows
 
 **Техническая поддержка (Get Help)** — встроенное приложение в [Windows](https://ru.wikipedia.org/wiki/Windows) для обращения в поддержку Microsoft. Оно имеет особенную функцию — инструмент полного удаления [Office](https://ru.wikipedia.org/wiki/Microsoft_Office).
 

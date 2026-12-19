@@ -1,10 +1,12 @@
+---
+logo: /img/logo/cleanmgr.png
+---
+
 # Очистка диска Windows
 
 Здесь приведены самые базовые способы очистки диска в Windows.
 
 ## cleanmgr
-
-<img src="/img/logo/cleanmgr.png" class="right" width="150px">
 
 В Windows уже встроено приложение "Очистка диска". Для его запуска найдите в поиске Windows "cleanmgr". Либо [выполните команду](/windows/run) `cleanmgr`.
 

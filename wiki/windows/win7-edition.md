@@ -1,6 +1,8 @@
-# Определение редакции Windows 7
+---
+logo: /img/logo/win7.png
+---
 
-<img src="/img/logo/win7.png" class="right" width="150px">
+# Определение редакции Windows 7
 
 Откройте Пуск, введите в поиске "winver" и нажмите Enter. Откроется окно, в котором тут же указана редакция Windows 7.
 

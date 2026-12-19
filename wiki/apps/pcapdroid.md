@@ -1,6 +1,8 @@
-# PCAPdroid
+---
+logo: /img/logo/pcapdroid.png
+---
 
-<img src="/img/logo/pcapdroid.png" class="right" width="200px">
+# PCAPdroid
 
 **PCAPdroid** — приложение для мониторинга сетевого трафика на Android. Позволяет отслеживать DNS-запросы, IP-адреса, к которым обращаются приложения. С [root-правами](/android/root) доступна расшифровка содержимого зашифрованного трафика (HTTPS).
 

@@ -1,6 +1,8 @@
-# ByeByeDPI
+---
+logo: /img/logo/byebyedpi.svg
+---
 
-<img src="/img/logo/byebyedpi.svg" class="right" width="200px">
+# ByeByeDPI
 
 **ByeByeDPI** или сокращённо ***bbd*** — Android-приложение для противодействия ограничениям [DPI](https://ru.wikipedia.org/wiki/Deep_packet_inspection), которое локально запускает ByeDPI и перенаправляет весь трафик через него.
 

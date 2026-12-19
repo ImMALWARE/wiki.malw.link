@@ -20,6 +20,8 @@
     "ghbuild": "git fetch --unshallow && vitepress build wiki"
   },
   "dependencies": {
+    "beercss": "^5.0.3",
+    "material-dynamic-colors": "^1.2.0",
     "vitepress": "^2.0.0-alpha.17",
     "vitepress-plugin-image-viewer": "^1.1.6"
   },

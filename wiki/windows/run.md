@@ -1,6 +1,8 @@
-# Выполнение команды в Windows
+---
+logo: /img/logo/run.png
+---
 
-<img src="/img/logo/run.png" class="right" width="150px">
+# Выполнение команды в Windows
 
 Проще всего выполнить команду в окне "Выполнить". Для его вызова нажмите горячую клавишу `Windows` + `R`.
 

@@ -1,6 +1,8 @@
-# Переустановка Windows без флешки
+---
+logo: /img/logo/windows10.png
+---
 
-<img src="/img/logo/windows10.png" class="right" width="100px">
+# Переустановка Windows без флешки
 
 ## Шаг 1: Скачайте ISO-образ Windows
 Проще всего сделать это на https://malw.link/apps/malwtool

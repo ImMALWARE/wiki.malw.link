@@ -1,6 +1,8 @@
-# Termius
+---
+logo: /img/logo/termius.png
+---
 
-<img src="/img/logo/termius.png" class="right" width="200">
+# Termius
 
 **Termius** — это современный кроссплатформенный SSH/SFTP/Telnet клиент. Его главная фишка — это единая экосистема: ты начинаешь настройку сервера на ПК, а продолжаешь администрировать его с телефона.
 

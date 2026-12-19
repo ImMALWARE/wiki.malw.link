@@ -1,6 +1,8 @@
-# Cloudflare WARP
+---
+logo: /img/logo/warp.png
+---
 
-<img src="/img/logo/warp.png" class="right" width="200px">
+# Cloudflare WARP
 
 **Cloudflare WARP** — это [VPN-сервис](/network/vpns/vpn-service), предоставляемый [Cloudflare](https://ru.wikipedia.org/wiki/Cloudflare), который предназначен для защиты и ускорения интернет-соединения. WARP не является анонимизирующим VPN и не меняет страну подключения пользователя. Поэтому в большинстве случаев при подключении у вас будет российский IP-адрес. Но при подключении через протокол MASQUE высока вероятность получить IP-адрес другой страны.
 

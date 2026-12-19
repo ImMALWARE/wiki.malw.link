@@ -1,5 +1,7 @@
-# Windows 10 LTSC Evaluation
+---
+logo: /img/logo/windows10.png
+---
 
-<img src="/img/logo/windows10.png" class="right" width="150px">
+# Windows 10 LTSC Evaluation
 
 **Evaluation** — пробная версия LTSC, доступная для скачивания [на сайте Microsoft](https://www.microsoft.com/ru-ru/evalcenter/download-windows-10-enterprise). Она работает 90 или 180 дней, затем требует активации или переустановки. [MalwTool](/apps/malwtool) может конвертировать её в обычную LTSC с помощью пункта "LTSC Evaluation -> LTSC", затем её можно будет активировать так же, как и обычную LTSC.

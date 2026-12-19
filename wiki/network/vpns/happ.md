@@ -1,6 +1,8 @@
-# Happ
+---
+logo: /img/logo/happ.png
+---
 
-<img src="/img/logo/happ.png" class="right" width="200px">
+# Happ
 
 **Happ** — это кроссплатформенный клиент для подключения к [VPN-серверам](/network/vpns/vpn). Поддерживает протоколы [VMess, VLESS](https://ru.wikipedia.org/wiki/VLESS), [Shadowsocks](https://ru.wikipedia.org/wiki/Shadowsocks), [Trojan](https://wiki.archlinux.org/title/Trojan) и [WireGuard](https://ru.wikipedia.org/wiki/WireGuard).
 
