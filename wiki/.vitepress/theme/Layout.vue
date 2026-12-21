@@ -385,7 +385,19 @@ onBeforeUnmount(() => {
 
         <div v-else class="wiki-doc-shell">
           <div class="wiki-doc-col">
-            <article class="round wiki-doc-card">
+            <article v-if="frontmatter.errorCode" class="round center-align wiki-doc-card wiki-error-card">
+              <div class="wiki-error-code">{{ frontmatter.errorCode }}</div>
+              <h1 class="wiki-error-title">{{ frontmatter.title }}</h1>
+              <Content class="vp-doc wiki-error-body" />
+              <nav class="center-align wiki-error-actions">
+                <a href="/" class="button round">
+                  <i>home</i>
+                  <span>{{ theme.notFound?.linkText || 'Вернуться на главную' }}</span>
+                </a>
+              </nav>
+            </article>
+
+            <article v-else class="round wiki-doc-card">
               <Content class="vp-doc" />
 
               <div class="divider medium-margin"></div>
@@ -440,7 +452,7 @@ onBeforeUnmount(() => {
             </ClientOnly>
           </div>
 
-          <aside v-if="toc.length" class="wiki-toc">
+          <aside v-if="toc.length && !frontmatter.errorCode" class="wiki-toc">
             <div class="wiki-toc-title">
               {{ theme.outline?.label || 'На этой странице' }}
             </div>
